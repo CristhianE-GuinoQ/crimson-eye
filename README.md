@@ -1,7 +1,7 @@
 
 # CRIMSON EYE
 
-![Demostración animada de Crimson Eye: introducción, seguimiento del cursor, tres clics y recuperación](assets/preview/crimson-eye-preview.gif)
+![Demostración animada de Crimson Eye: introducción, seguimiento del cursor, tres clics y recuperación](assets/preview/crimson-eye.gif)
 
 Experiencia web interactiva en ASCII. **Creado por CristhianG.** El GIF es una grabación de la ejecución real, no es interactivo. El sitio sí responde al cursor y al tacto.
 
