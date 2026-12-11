@@ -1,0 +1,9 @@
+# Cómo funciona
+
+1. **Introducción.** `loop` activa `drawIntro` durante `INTRO_MS` (3000 ms). `INTRO_GRID` y `makeIntroTitleStrip` construyen el título pixelado. `introText` determina cuándo se teclean las letras, aparece el crédito y el mensaje, entra la interferencia y se desintegra el texto. Se revela el ojo que dibuja el propio motor; no se reproduce un vídeo.
+2. **Primer clic.** `hit` lleva `clickStage` a 1 y programa una onda de 475 ms. Sigue un parpadeo breve; `currentInjury` calcula el crecimiento de la primera red de venas y las lágrimas.
+3. **Segundo clic.** La misma progresión amplía el veteado y las lágrimas. `makeVeins`, `veinSamples` y `veinMask` definen y evalúan las ramificaciones. `shade` aplica la paleta, la proyección de las venas laterales y la continuidad de la parte blanca.
+4. **Ondas.** `rippleProfile` precalcula un paquete amortiguado de dos crestas. `currentInjury` avanza su frente radial y `shade` lo convierte en desplazamiento y deformación de los propios glifos rojos. La onda no es un círculo superpuesto.
+5. **Tercer clic.** Tras el pulso, `updateProgress` captura la posición visible de un puntero de ratón y oculta el nativo. `drawCapturedCursor` eleva la réplica y la lleva en espiral hacia la pupila; el radio se contrae al final. En pantallas táctiles no se simula un cursor de ratón.
+6. **Fase roja.** `reaction` acelera la transición luego de la succión: interferencia, apagón y reaparición con pupila vertical. Controla `slit`, `zoom`, `hitShake`, `heat` y `light`; `draw` usa estos valores para el temblor y las filas compactas.
+7. **Recuperación.** `reaction` comprime los párpados, `finalSeam` dibuja la línea de cierre y el ojo vuelve a abrirse. `clearInjury` reinicia la progresión y `releaseCursor` restituye el puntero al final. El seguimiento y los parpadeos continúan sin repetir la introducción.
